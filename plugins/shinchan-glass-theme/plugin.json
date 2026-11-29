@@ -1,0 +1,13 @@
+{
+  "name": "shinchan-glass-theme",
+  "displayName": "蜡笔小新护眼毛玻璃主题",
+  "version": "1.0.0",
+  "description": "护眼浅绿渐变毛玻璃主题：少女体大字号、思考框与卡片磨砂玻璃化、右下角呼吸摇摆小新动态挂件、模型选择旁并排 Token 速率与总量胶囊挂件。",
+  "logo": "assets/logo.png",
+  "author": "WW",
+  "suggestedPrompts": [
+    "把当前窗口实时注入蜡笔小新毛玻璃皮肤",
+    "将蜡笔小新毛玻璃皮肤永久固化到客户端核心包",
+    "调整右下角小新挂件大小或主题字号"
+  ]
+}

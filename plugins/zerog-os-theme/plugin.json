@@ -1,0 +1,11 @@
+{
+  "name": "zerog-os-theme",
+  "displayName": "零重力深空星野主题系统 (Zero-G OS v3.0)",
+  "version": "3.0.0",
+  "description": "适配 Antigravity Electron 桌面端的多世界高定皮肤引擎：奇点琥珀黑洞金、霜白圣殿神谕白、幽冥切伦科夫深渊蓝、蜡笔小新护眼绿与官方原生模式实时秒切，内置 5,000 颗分层银河微星、鼠标聚光星座连线、点击绽放星群及全局透星毛玻璃框架。",
+  "author": "Zero-G Studio",
+  "suggestedPrompts": [
+    "构建并更新零重力桌面主题载荷",
+    "重新打包带有 Zero-G OS v3.0 皮肤的客户端核心包"
+  ]
+}
